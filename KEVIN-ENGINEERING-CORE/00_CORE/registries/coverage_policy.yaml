@@ -1,0 +1,15 @@
+version: 1
+minimum_options_per_capability: 3
+required:
+  - primary_skill
+  - alternative_skill_2
+  - alternative_skill_3
+  - assigned_agent
+  - references
+  - validation_method
+availability_states: [integrated, native_fallback, external_manifest, needs_review, unavailable]
+rules:
+  - External candidates do not count as verified functional options until inspected.
+  - A native KEVIN fallback must be present for every high-priority capability.
+  - Skills with runtime dependencies must declare them.
+  - License and provenance are mandatory for imported material.

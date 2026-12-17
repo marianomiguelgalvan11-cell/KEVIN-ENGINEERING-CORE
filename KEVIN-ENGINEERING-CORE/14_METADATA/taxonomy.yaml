@@ -1,0 +1,5 @@
+version: 1
+domains:
+  sciences: [mathematics, physics, chemistry, materials_science, computational_science]
+  engineering: [electrical, electronics, mechanical, electromechanical, mechatronics, robotics, industrial_automation, civil, architecture, chemical, aerospace, energy, computer_systems, telecommunications, networks_it]
+  cross_cutting: [thermodynamics, fluid_mechanics, control_theory, numerical_methods, safety, sustainability, standards, project_management]

@@ -1,0 +1,81 @@
+{
+  "version": "1.0",
+  "agents": [
+    {
+      "id": "AG-KEVIN-COORDINATOR",
+      "path": "06_AGENTS/coordinators/kevin-engineering-coordinator/AGENT.md"
+    },
+    {
+      "id": "AG-SCIENCE-COORDINATOR",
+      "path": "06_AGENTS/coordinators/scientific-coordinator/AGENT.md"
+    },
+    {
+      "id": "AG-MATH",
+      "path": "06_AGENTS/specialists/mathematics/AGENT.md"
+    },
+    {
+      "id": "AG-PHYSICS",
+      "path": "06_AGENTS/specialists/physics/AGENT.md"
+    },
+    {
+      "id": "AG-CHEMISTRY",
+      "path": "06_AGENTS/specialists/chemistry/AGENT.md"
+    },
+    {
+      "id": "AG-ELECTRICAL",
+      "path": "06_AGENTS/specialists/electrical-engineering/AGENT.md"
+    },
+    {
+      "id": "AG-ELECTRONICS",
+      "path": "06_AGENTS/specialists/electronics/AGENT.md"
+    },
+    {
+      "id": "AG-MECHANICAL",
+      "path": "06_AGENTS/specialists/mechanical-engineering/AGENT.md"
+    },
+    {
+      "id": "AG-MECHATRONICS",
+      "path": "06_AGENTS/specialists/mechatronics/AGENT.md"
+    },
+    {
+      "id": "AG-ROBOTICS",
+      "path": "06_AGENTS/specialists/robotics/AGENT.md"
+    },
+    {
+      "id": "AG-AUTOMATION",
+      "path": "06_AGENTS/specialists/industrial-automation/AGENT.md"
+    },
+    {
+      "id": "AG-CIVIL",
+      "path": "06_AGENTS/specialists/civil-engineering/AGENT.md"
+    },
+    {
+      "id": "AG-BIM-MEP",
+      "path": "06_AGENTS/specialists/bim-mep/AGENT.md"
+    },
+    {
+      "id": "AG-CHEMICAL",
+      "path": "06_AGENTS/specialists/chemical-engineering/AGENT.md"
+    },
+    {
+      "id": "AG-ENERGY",
+      "path": "06_AGENTS/specialists/energy-engineering/AGENT.md"
+    },
+    {
+      "id": "AG-SOFTWARE",
+      "path": "06_AGENTS/specialists/software-systems/AGENT.md"
+    },
+    {
+      "id": "AG-NETWORKS",
+      "path": "06_AGENTS/specialists/telecommunications-networks/AGENT.md"
+    },
+    {
+      "id": "AG-THERMAL-FLUIDS",
+      "path": "06_AGENTS/specialists/thermal-fluids/AGENT.md"
+    },
+    {
+      "id": "AG-VALIDATION",
+      "path": "06_AGENTS/specialists/engineering-validation/AGENT.md"
+    }
+  ]
+}

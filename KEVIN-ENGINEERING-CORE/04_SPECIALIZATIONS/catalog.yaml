@@ -1,0 +1,20 @@
+version: 1
+tracks:
+  - electrical-installations-and-protection
+  - power-systems-and-machines
+  - power-electronics-and-drives
+  - embedded-electronics-and-pcb
+  - plc-hmi-scada
+  - industrial-networks-and-iiot
+  - robotics-and-ros
+  - mechanical-cad-cae-cam
+  - BIM-architecture-MEP
+  - HVAC-and-thermal-systems
+  - hydraulics-and-pneumatics
+  - renewable-energy-and-storage
+  - civil-structures-and-construction
+  - process-engineering-and-safety
+  - software-engineering-for-engineering-tools
+  - computational-modeling-and-simulation
+  - telecommunications-and-RF
+  - cybersecurity-for-industrial-systems

@@ -1,0 +1,9 @@
+id,name,category,availability,dependency,notes
+TOOL-001,Python,computation,external-runtime,Python 3,for scripts and reproducible calculations
+TOOL-002,FreeCAD,CAD,optional,FreeCAD installation,open-source CAD/CAE capability
+TOOL-003,OpenSCAD,CAD,optional,OpenSCAD installation,parametric code-based modeling
+TOOL-004,KiCad,EDA,optional,KiCad installation,electronic schematic and PCB
+TOOL-005,OpenPLC,automation,optional,environment-specific,PLC training/runtime; validate deployment safety
+TOOL-006,ROS 2,robotics,optional,ROS distribution,robot middleware and simulation integration
+TOOL-007,OpenFOAM,CAE,optional,distribution-specific,CFD solver
+TOOL-008,Git,version-control,optional,Git environment,source history and reproducibility

@@ -1,0 +1,11 @@
+id,repo,url,area,description,license_status,incorporation,backup_role
+EXT-001,BaratiLab/mechanical-engineering-skills,https://github.com/BaratiLab/mechanical-engineering-skills,Mechanical/CAD/CAE,33 engineering skills with CAD and checked workflows,inspect per repo/skill license,manifest only until license checked,external candidate
+EXT-002,K-Dense-AI/scientific-agent-skills,https://github.com/K-Dense-AI/scientific-agent-skills,Science/research,science and engineering skill library,MIT root but each skill license metadata must be checked,manifest only until selection,external candidate
+EXT-003,lukeoishi/engineering-agent-skills,https://github.com/lukeoishi/engineering-agent-skills,CAD engineering,hardware CAD pipeline and agent orchestration,PolyForm Noncommercial 1.0.0 per README; commercial license needed,do not bundle absent license decision,noncommercial option
+EXT-004,zunyiqingfeng-code/skills,https://github.com/zunyiqingfeng-code/skills,CAD/SolidWorks/Simulink,engineering automation skills,license to verify,manifest only,external candidate
+EXT-005,walterkken/doc-driven-engineering-software-skills,https://github.com/walterkken/doc-driven-engineering-software-skills,COMSOL/ANSYS/AutoCAD/SolidWorks/Abaqus/OpenFOAM/KiCad,documentation-driven software workflows,license to verify,manifest only,external candidate
+EXT-006,SparkyAutomation/CadIt,https://github.com/SparkyAutomation/CadIt,CAD/robotics/hardware,create and export CAD and robot description artifacts,license to verify,manifest only,external candidate
+EXT-007,holdonyb/robotics-design-skill-suite,https://github.com/holdonyb/robotics-design-skill-suite,Robotics/CAD/ROS,router suite with pinned external skills,license and pinned source audit needed,manifest only,external candidate
+EXT-008,Seahan1/hardware-agency-agents,https://github.com/Seahan1/hardware-agency-agents,PCB/embedded/power/validation,hardware engineering specialists,license to verify,manifest only,external candidate
+EXT-009,arpitg1304/robotics-agent-skills,https://github.com/arpitg1304/robotics-agent-skills,Robotics/ROS,robotics software skills and test harness,license to verify,manifest only,external candidate
+EXT-010,0xDeFix/text2cad,https://github.com/0xDeFix/text2cad,CAD/robotics,STEP/DXF/URDF/SDF creation workflows,license to verify,manifest only,external candidate

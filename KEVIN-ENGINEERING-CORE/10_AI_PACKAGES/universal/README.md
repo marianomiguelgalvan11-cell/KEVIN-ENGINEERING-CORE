@@ -1,0 +1,1 @@
+Formato neutral: cada Skill contiene `SKILL.md` con frontmatter YAML `name` y `description`, instrucciones y referencias opcionales. Agents poseen `AGENT.md` con rol, workflow, límites y rutas de Skills.

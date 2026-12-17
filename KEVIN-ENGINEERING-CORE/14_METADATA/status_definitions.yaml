@@ -1,0 +1,9 @@
+version: 1
+statuses:
+  draft: "Contenido inicial, no revisado."
+  needs_review: "Pendiente de revisión técnica, licencia o dependencia."
+  integrated: "Archivos integrados legalmente y metadatos conservados."
+  tested: "Pruebas documentadas ejecutadas en entorno indicado."
+  validated_for_example: "Validado únicamente para el caso de prueba declarado."
+  professionally_reviewed: "Revisado por profesional identificado y competente; alcance indicado."
+  unavailable: "Fuente o dependencia no disponible; fallback activado."

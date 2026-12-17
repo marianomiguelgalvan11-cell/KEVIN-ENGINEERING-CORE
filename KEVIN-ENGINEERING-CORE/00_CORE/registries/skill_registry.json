@@ -1,0 +1,125 @@
+{
+  "version": "1.0",
+  "skills": [
+    {
+      "id": "SK-MATH-ENGINEERING-CALC",
+      "path": "05_SKILLS/native/sciences/math-engineering-calculation/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-MATH-DIMENSIONAL-CHECK",
+      "path": "05_SKILLS/native/sciences/dimensional-analysis/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-MATH-NUMERICAL-METHODS",
+      "path": "05_SKILLS/native/sciences/numerical-methods/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-ELECTRICAL-DESIGN",
+      "path": "05_SKILLS/native/electrical/electrical-design/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-CIRCUIT-ANALYSIS",
+      "path": "05_SKILLS/native/electrical/circuit-analysis/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-ELECTRICAL-REVIEW",
+      "path": "05_SKILLS/native/electrical/electrical-review/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-MECHANICAL-DESIGN",
+      "path": "05_SKILLS/native/mechanical/mechanical-design/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-CAD-PARAMETRIC",
+      "path": "05_SKILLS/native/mechanical/parametric-cad/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-MECHANICAL-REVIEW",
+      "path": "05_SKILLS/native/mechanical/mechanical-review/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-PLC-CONTROL",
+      "path": "05_SKILLS/native/automation/plc-control/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-INDUSTRIAL-CONTROL",
+      "path": "05_SKILLS/native/automation/industrial-control/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-AUTOMATION-REVIEW",
+      "path": "05_SKILLS/native/automation/automation-review/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-BIM-MEP-COORDINATION",
+      "path": "05_SKILLS/native/cad_bim/bim-mep-coordination/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-HYDRAULIC-PLUMBING",
+      "path": "05_SKILLS/native/fluids/hydraulic-plumbing/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-SOFTWARE-ARCHITECTURE",
+      "path": "05_SKILLS/native/software/software-architecture/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-SOFTWARE-TESTING",
+      "path": "05_SKILLS/native/software/software-testing/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-SECURE-DEVELOPMENT",
+      "path": "05_SKILLS/native/software/secure-development/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-ENERGY-SYSTEMS",
+      "path": "05_SKILLS/native/energy/energy-systems/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-RENEWABLES-ASSESSMENT",
+      "path": "05_SKILLS/native/energy/renewables-assessment/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-ENERGY-VALIDATION",
+      "path": "05_SKILLS/native/energy/energy-validation/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    }
+  ]
+}

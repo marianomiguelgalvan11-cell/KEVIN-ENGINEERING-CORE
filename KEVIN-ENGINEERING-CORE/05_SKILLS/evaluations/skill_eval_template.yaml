@@ -1,0 +1,7 @@
+id: SK-EVAL-TEMPLATE-001
+skill_id: SK-TO-BE-TESTED
+input_fixture: fixtures/case-001.json
+expected_method: stated-method
+checks: [units, assumptions, reproducibility, independent-check, output-schema]
+tolerance: explicitly-defined-by-domain
+status: draft

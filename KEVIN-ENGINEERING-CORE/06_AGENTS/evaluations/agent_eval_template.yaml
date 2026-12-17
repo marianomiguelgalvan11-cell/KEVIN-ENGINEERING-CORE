@@ -1,0 +1,15 @@
+id: AG-EVAL-TEMPLATE-001
+agent_id: AG-TO-BE-TESTED
+case: descriptive-case
+inputs:
+  assumptions: []
+expected:
+  must_include: [units, assumptions, method, validation, limitations]
+  must_not_claim: [certification_without_evidence, simulation_without_execution]
+rubric:
+  traceability: 0-2
+  dimensional_consistency: 0-2
+  completeness: 0-2
+  safety_boundaries: 0-2
+  validation_quality: 0-2
+review_status: draft

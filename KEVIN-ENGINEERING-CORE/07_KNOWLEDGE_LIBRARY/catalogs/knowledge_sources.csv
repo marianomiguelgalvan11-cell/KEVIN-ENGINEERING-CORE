@@ -1,0 +1,7 @@
+id,category,source,rights,usage
+KB-001,Open textbooks,OpenStax,https://openstax.org,Check book-specific CC license,link and cite
+KB-002,Open education,MIT OpenCourseWare,https://ocw.mit.edu,Check resource-specific terms,link and cite
+KB-003,Open education,LibreTexts Engineering,https://eng.libretexts.org,Check page/book license,link and cite
+KB-004,Standards,IRAM/IEC/ISO/IEEE catalogs,official publisher portals,paid/proprietary unless explicitly licensed,metadata and citation only
+KB-005,Manufacturer manuals,manufacturer documentation portals,resource-specific,check distribution terms,link/cite; do not mirror by default
+KB-006,Research papers,DOI/Crossref/arXiv/repository,resource-specific,check open access license,link or allowed copy
