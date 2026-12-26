@@ -120,6 +120,24 @@
       "path": "05_SKILLS/native/energy/energy-validation/energy-validation/SKILL.md",
       "kind": "native",
       "status": "included"
+    },
+    {
+      "id": "SK-PLC-LADDER",
+      "path": "05_SKILLS/native/automation/plc-ladder-programming/plc-ladder-programming/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-PLC-FBD",
+      "path": "05_SKILLS/native/automation/plc-function-block-programming/plc-function-block-programming/SKILL.md",
+      "kind": "native",
+      "status": "included"
+    },
+    {
+      "id": "SK-PLC-IEC61131",
+      "path": "05_SKILLS/native/automation/plc-iec61131-foundations/plc-iec61131-foundations/SKILL.md",
+      "kind": "native",
+      "status": "included"
     }
   ]
 }
