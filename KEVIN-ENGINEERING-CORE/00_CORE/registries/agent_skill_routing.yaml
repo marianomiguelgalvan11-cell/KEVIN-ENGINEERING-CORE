@@ -7,9 +7,9 @@ routes:
   electrical: {agent: AG-ELECTRICAL, primary: SK-ELECTRICAL-DESIGN, alternatives: [SK-CIRCUIT-ANALYSIS, SK-ELECTRICAL-REVIEW], coverage: native}
   electronics: {agent: AG-ELECTRONICS, primary: SK-CIRCUIT-ANALYSIS, alternatives: [SK-ELECTRICAL-DESIGN, SK-SECURE-DEVELOPMENT], coverage: fallback}
   mechanical: {agent: AG-MECHANICAL, primary: SK-MECHANICAL-DESIGN, alternatives: [SK-CAD-PARAMETRIC, SK-MECHANICAL-REVIEW], coverage: native}
-  mechatronics: {agent: AG-MECHATRONICS, primary: SK-PLC-CONTROL, alternatives: [SK-INDUSTRIAL-CONTROL, SK-ELECTRICAL-DESIGN], coverage: fallback}
-  robotics: {agent: AG-ROBOTICS, primary: SK-PLC-CONTROL, alternatives: [SK-INDUSTRIAL-CONTROL, SK-MECHANICAL-DESIGN], coverage: fallback}
-  automation: {agent: AG-AUTOMATION, primary: SK-PLC-CONTROL, alternatives: [SK-INDUSTRIAL-CONTROL, SK-AUTOMATION-REVIEW], coverage: native}
+  mechatronics: {agent: AG-MECHATRONICS, primary: SK-PLC-IEC61131, alternatives: [SK-PLC-LADDER, SK-PLC-FBD], coverage: native}
+  robotics: {agent: AG-ROBOTICS, primary: SK-PLC-IEC61131, alternatives: [SK-PLC-LADDER, SK-PLC-FBD], coverage: native}
+  automation: {agent: AG-AUTOMATION, primary: SK-PLC-LADDER, alternatives: [SK-PLC-FBD, SK-PLC-CONTROL, SK-AUTOMATION-REVIEW], coverage: native}
   civil: {agent: AG-CIVIL, primary: SK-BIM-MEP-COORDINATION, alternatives: [SK-MECHANICAL-DESIGN, SK-MECHANICAL-REVIEW], coverage: fallback}
   architecture_bim_mep: {agent: AG-BIM-MEP, primary: SK-BIM-MEP-COORDINATION, alternatives: [SK-ELECTRICAL-DESIGN, SK-HYDRAULIC-PLUMBING], coverage: native}
   chemical: {agent: AG-CHEMICAL, primary: SK-MATH-ENGINEERING-CALC, alternatives: [SK-MATH-DIMENSIONAL-CHECK, SK-ENERGY-SYSTEMS], coverage: fallback}
